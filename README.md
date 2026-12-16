@@ -2,7 +2,7 @@
 
 Welcome to my personal developer portfolio!
 
-I'm a third-year Software Engineering student passionate about web development, programming, and technology.
+I'm a Software Engineering student passionate about web development, programming, and technology.
 
 ## 🚀 About This Project
 
